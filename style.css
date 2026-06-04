@@ -197,10 +197,7 @@ a { text-decoration: none; color: inherit; }
     border-top: 1px solid #F3F4F6;
     flex-wrap: wrap;
 }
-.sth{
-    display: grid;
-    grid-template-columns: 1fr,  1fr,  1fr;
-}
+
 .btn-icon {
     padding: 7px 14px;
     border: none;
@@ -352,5 +349,5 @@ a { text-decoration: none; color: inherit; }
 }
 
 #footer{
-    background-color: var(--color-accent-);
+    background-color: var(--color-accent);
 }
